@@ -1,0 +1,55 @@
+# Rinyon | XV8 Battlesuit
+
+**Star Renegades · Hero 17 · v0.19.3 · Steam 1.5.1.5 · Windows x64**
+
+Shas’vre T’au Rinyon is a former Breacher who pilots an XV8 Crisis Battlesuit. Mark a target for a Hammerhead railgun strike, turn incoming fire into a jet-assisted counterattack, or risk three turns charging Killing Blow.
+
+If the suit goes down, Rinyon ejects. Fight on foot with **Pistol Shot** and **Wreckage Cover**, then spend **4 camp points** to bring the XV8 back with half health, half armor, and full shields. Pilot and suit share one squad slot.
+
+Rinyon comes with custom sprites, animations, sound effects, five starting perks to choose from, and relationship dialogue with all 16 original heroes.
+
+## Download and play
+
+Open **Releases** and choose **one** ZIP. Both contain the same hero and audio. Neither requires Vortex or a Nexus account.
+
+Before installing, close the game, let Steam finish syncing, and back up any of these folders you have in Documents — `Star Renegades`, `Star Renegades XV8`, and `Star Renegades XV8 Test`.
+
+|Download|Installation|
+|-|-|
+|**Standalone Installer Win64** · Recommended|Extract the ZIP outside the game folder. Run `Install-Rinyon-0.19.3.exe`, confirm the game folder, and select **Install Rinyon**. Leave all boxes unchecked for rapid fire and custom audio.|
+|**Manual**|Keep your compatible BepInEx 5.4 x64 installation or install [BepInEx 5.4.23.6 for Windows x64](https://github.com/BepInEx/BepInEx/releases/tag/v5.4.23.6). Merge the ZIP’s `BepInEx` folder into the folder containing `Star Renegades.exe`. The DLL belongs in `BepInEx\\patchers`.|
+
+The offline installer requires .NET Framework 4.8 and includes BepInEx 5.4.23.6 for clean installs. It keeps an existing compatible loader. The EXE is unsigned. Installer source and third-party notices are included in the ZIP.
+
+Launch through Steam and check the title screen for **XV8 0.19.3 A** or **B**. Start a **new run** on your existing profile to choose Rinyon. Ongoing runs keep their squads. Steam achievements are disabled while the mod is active.
+
+## Abilities
+
+|Level|Ability|What it does|
+|-|-|-|
+|1|Twin Burst Cannon|Fires four rapid bursts for four damage hits.|
+|1|Missile Pod|Launches one missile to damage and stagger an enemy.|
+|1|Shield Brace / Deploy Drone|Reinforces shields. At zero shields, deploy a replacement drone.|
+|2|Missile Salvo|Assign three missiles to one enemy or split them across targets.|
+|4|Markerlight|Marks an enemy for three turns without dealing damage.|
+|6|Kauyon’s Reversal|Spend 25 Fury to evade and counter incoming attacks.|
+|8|Hammerhead Gunship|Spend 50 Fury to call down an armor-piercing railgun strike on a Marked target.|
+|10|Killing Blow|Charge for three turns, then unleash a barrage on any row. Executes a target already below 15% HP at impact.|
+
+## Saves and removal
+
+The game shows **three slots at a time**. Bank A starts with a one-time copy of your original saves. Bank B opens earlier XV8 test saves. They progress separately. If the slots look wrong, quit before saving.
+
+To switch to B, reopen setup and select **Continue earlier XV8 saves in bank B**. Manual users can copy `Options\\XV8-UseTestSaves.txt` beside the DLL. Remove the Steam launch option `-xv8-test-saves` to let the installer control bank selection.
+
+To return to the original slots, close the game and choose **Remove** in setup. Manual users can move `XV8.Roster.dll` and the XV8 option files out of `BepInEx\\patchers`. Keep all save folders separate.
+
+<details>
+<summary>Verify v0.19.3 downloads with SHA-256</summary>
+
+```text
+f10c4ba1775f24a2906e954c76f275b0f39c9c25936db94a77e71f29ea4d9bc8  XV8-Hero17-v0.19.3-Standalone-Installer-Win64.zip
+4c4514db59aca636738ddc6ad50d7fdfe7f546d6b9426ca8626ba9ca31b4b550  XV8-Hero17-v0.19.3-Manual.zip
+8b256ae4a8937dc5f7e3ed32fb65e27de061cdb44f6eb04360bacae35a9ad289  Install-Rinyon-0.19.3.exe
+```
+
